@@ -1,0 +1,19 @@
+{
+  "questionNo": "1",
+  "question": "Write an expression for the sequence of operations described below. add g to 6 , then multiply 8 by the result Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "8 ( 6 + g )",
+  "studentAnswer": "g+6\u00d78",
+  "completeTextExtractLines": [
+    "1 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "add g to 6 , then multiply 8 by the result",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "8 ( 6 + g )",
+    "Aiden answered",
+    "g+6\u00d78"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "questionNo": "51",
+  "question": "Write an expression for the sequence of operations described below. raise m to the 9th power, then subtract the result from 5 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "9 5 \u2013 m",
+  "studentAnswer": "9 (m -5)",
+  "completeTextExtractLines": [
+    "51 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "raise m to the 9th power, then subtract the result from 5",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "9 5 \u2013 m",
+    "Aiden answered",
+    "9 (m -5)"
+  ]
+}

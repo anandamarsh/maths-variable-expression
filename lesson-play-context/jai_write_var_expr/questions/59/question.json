@@ -1,0 +1,21 @@
+{
+  "questionNo": "59",
+  "question": "Write an expression for the sequence of operations described below. double 5 , then divide z by the result Do not simplify any part of the expression. z 2 5 2\u22c55",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "z 5",
+  "studentAnswer": "\u22c55 z",
+  "completeTextExtractLines": [
+    "59 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "double 5 , then divide z by the result",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "z",
+    "2 5",
+    "Aiden answered",
+    "2\u22c55",
+    "z"
+  ]
+}

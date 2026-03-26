@@ -1,0 +1,9 @@
+{
+  "id": "maths-variable-expression",
+  "name": "Maths Variable Expression",
+  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"20\" fill=\"#10233d\"/><rect x=\"9\" y=\"9\" width=\"46\" height=\"46\" rx=\"14\" fill=\"#1f3a5f\" stroke=\"#f6bd60\" stroke-width=\"2\"/><path d=\"M20 41 30 23l6 11 8-11\" stroke=\"#fff7e6\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"41\" r=\"2.5\" fill=\"#f28482\"/><circle cx=\"30\" cy=\"23\" r=\"2.5\" fill=\"#84a59d\"/><circle cx=\"36\" cy=\"34\" r=\"2.5\" fill=\"#f6bd60\"/><circle cx=\"44\" cy=\"23\" r=\"2.5\" fill=\"#f7ede2\"/></svg>",
+  "tags": ["algebra", "variable expressions", "parentheses", "notation"],
+  "subjects": ["maths"],
+  "skills": ["writing variable expressions", "using parentheses", "order of operations", "algebraic notation"],
+  "description": "Maths Variable Expression is a new interactive maths game project focused on helping Jai translate verbal instructions into algebraic expressions. This initial stage is a scaffolded hello-world deployment with the lesson-play context copied into the repository for the next build step."
+}

@@ -1,0 +1,19 @@
+{
+  "questionNo": "8",
+  "question": "Write an expression for the sequence of operations described below. add n to 7 , then triple the result Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "3 ( 7 + n )",
+  "studentAnswer": "3 n+7",
+  "completeTextExtractLines": [
+    "8 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "add n to 7 , then triple the result",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "3 ( 7 + n )",
+    "Aiden answered",
+    "3 n+7"
+  ]
+}

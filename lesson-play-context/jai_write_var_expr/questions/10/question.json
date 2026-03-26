@@ -1,0 +1,21 @@
+{
+  "questionNo": "10",
+  "question": "Write an expression for the sequence of operations described below. raise r to the 4th power, then divide 8 by the result Do not simplify any part of the expression. 8 4 r",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "8 4",
+  "studentAnswer": "4 r 8",
+  "completeTextExtractLines": [
+    "10 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "raise r to the 4th power, then divide 8 by the result",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "8",
+    "4 r",
+    "Aiden answered",
+    "4 r",
+    "8"
+  ]
+}

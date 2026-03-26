@@ -1,0 +1,19 @@
+{
+  "questionNo": "6",
+  "question": "Write an expression for the sequence of operations described below. multiply 9 by s , then triple the result Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "3 ( 9 s )",
+  "studentAnswer": "3 9s",
+  "completeTextExtractLines": [
+    "6 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "multiply 9 by s , then triple the result",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "3 ( 9 s )",
+    "Aiden answered",
+    "3 9s"
+  ]
+}

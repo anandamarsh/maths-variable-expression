@@ -1,0 +1,19 @@
+{
+  "questionNo": "33",
+  "question": "Write an expression for the sequence of operations described below. 10 decreased by the product of g and 5 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "10 \u2013 g 5",
+  "studentAnswer": "(g\u22c55) -10",
+  "completeTextExtractLines": [
+    "33 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "10 decreased by the product of g and 5",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "10 \u2013 g 5",
+    "Aiden answered",
+    "(g\u22c55) -10"
+  ]
+}

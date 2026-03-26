@@ -1,0 +1,19 @@
+{
+  "questionNo": "72",
+  "question": "Write an expression for the sequence of operations described below. b less than the difference of 8 and 2 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "( 8 \u2013 2 ) \u2013 b",
+  "studentAnswer": "b-(8-2)",
+  "completeTextExtractLines": [
+    "72 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "b less than the difference of 8 and 2",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "( 8 \u2013 2 ) \u2013 b",
+    "Aiden answered",
+    "b-(8-2)"
+  ]
+}

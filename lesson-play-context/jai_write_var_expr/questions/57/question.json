@@ -1,0 +1,19 @@
+{
+  "questionNo": "57",
+  "question": "Write an expression for the sequence of operations described below. triple 4 , subtract the result from y , then subtract what you have from 2 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "2 \u2013 ( y \u2013 3 4 )",
+  "studentAnswer": "(4\u22c53-y) -2",
+  "completeTextExtractLines": [
+    "57 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple 4 , subtract the result from y , then subtract what you have from 2",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "2 \u2013 ( y \u2013 3 4 )",
+    "Aiden answered",
+    "(4\u22c53-y) -2"
+  ]
+}

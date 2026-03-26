@@ -1,0 +1,19 @@
+{
+  "questionNo": "15",
+  "question": "Write an expression for the sequence of operations described below. 9 decreased by the difference of j and 2 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "9 \u2013 ( j \u2013 2 )",
+  "studentAnswer": "(j-2-9)",
+  "completeTextExtractLines": [
+    "15 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "9 decreased by the difference of j and 2",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "9 \u2013 ( j \u2013 2 )",
+    "Aiden answered",
+    "(j-2-9)"
+  ]
+}

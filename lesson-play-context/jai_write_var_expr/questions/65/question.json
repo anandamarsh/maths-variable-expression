@@ -1,0 +1,19 @@
+{
+  "questionNo": "65",
+  "question": "Write an expression for the sequence of operations described below. add r to p , add the result to q , then subtract what you have from s Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "s \u2013 [ q + ( p + r ) ]",
+  "studentAnswer": "(r+p+q) -s",
+  "completeTextExtractLines": [
+    "65 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "add r to p , add the result to q , then subtract what you have from s",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "s \u2013 [ q + ( p + r ) ]",
+    "Aiden answered",
+    "(r+p+q) -s"
+  ]
+}

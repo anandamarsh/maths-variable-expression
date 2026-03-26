@@ -1,0 +1,22 @@
+{
+  "questionNo": "29",
+  "question": "Write an expression for the sequence of operations described below. triple k , multiply the result by 5 , then divide 8 by what you have Do not simplify any part of the expression. 8 ( 3 k ) 5 5 (k\u22c53) \u22c5",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "8 3 k ) 5",
+  "studentAnswer": "5 k\u22c53) \u22c5 8",
+  "completeTextExtractLines": [
+    "29 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple k , multiply the result by 5 , then divide 8 by what you have",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "8",
+    "( 3 k ) 5",
+    "Aiden answered",
+    "5",
+    "(k\u22c53) \u22c5",
+    "8"
+  ]
+}

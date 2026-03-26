@@ -1,0 +1,19 @@
+{
+  "questionNo": "48",
+  "question": "Write an expression for the sequence of operations described below. add b to c , double the result, then add d to what you have Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "2 ( c + b ) + d",
+  "studentAnswer": "(b+c\u22c52) +d",
+  "completeTextExtractLines": [
+    "48 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "add b to c , double the result, then add d to what you have",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "2 ( c + b ) + d",
+    "Aiden answered",
+    "(b+c\u22c52) +d"
+  ]
+}

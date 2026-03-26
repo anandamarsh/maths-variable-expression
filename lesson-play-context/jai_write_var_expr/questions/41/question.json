@@ -1,0 +1,19 @@
+{
+  "questionNo": "41",
+  "question": "Write an expression for the sequence of operations described below. multiply 10 by 4 , add f to the result, then raise what you have to the 2nd power Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "2 ( 10 4 + f )",
+  "studentAnswer": "2 (10\u22c54) +f",
+  "completeTextExtractLines": [
+    "41 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "multiply 10 by 4 , add f to the result, then raise what you have to the 2nd power",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "2 ( 10 4 + f )",
+    "Aiden answered",
+    "2 (10\u22c54) +f"
+  ]
+}

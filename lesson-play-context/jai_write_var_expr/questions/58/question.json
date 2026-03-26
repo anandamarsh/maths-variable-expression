@@ -1,0 +1,23 @@
+{
+  "questionNo": "58",
+  "question": "Write an expression for the sequence of operations described below. divide k by 5 , subtract the result from 3 , then triple what you have Do not simplify any part of the expression. k 3 3 \u2013 5 -3 \u22c53",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "k 3 \u2013 5",
+  "studentAnswer": "k -3 \u22c53 5",
+  "completeTextExtractLines": [
+    "58 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "divide k by 5 , subtract the result from 3 , then triple what you have",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "k",
+    "3 3 \u2013",
+    "5",
+    "Aiden answered",
+    "k",
+    "-3 \u22c53",
+    "5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "questionNo": "17",
+  "question": "Write an expression for the sequence of operations described below. triple n , then raise the result to the 3rd power Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "3 ( 3 n )",
+  "studentAnswer": "3 n\u22c53",
+  "completeTextExtractLines": [
+    "17 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple n , then raise the result to the 3rd power",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "3 ( 3 n )",
+    "Aiden answered",
+    "3 n\u22c53"
+  ]
+}

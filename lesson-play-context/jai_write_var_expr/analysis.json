@@ -1,0 +1,273 @@
+{
+  "id": "2001000583-7-R.2-write_variable_expressions_two_or_three_operations",
+  "summary": "Jai anand did well with many expression-writing questions, especially when the steps stayed in a straightforward order, like taking a power and then adding, subtracting, multiplying, or dividing. He also showed solid understanding on several nested expressions such as adding a difference to a number or doubling a sum. The main area to strengthen is keeping the order of operations exactly as the words describe when grouping symbols are needed. Most of his missed questions fit a clear pattern: he often knew the right numbers and variables, but the expression was reversed, missing parentheses, or written as if the last operation happened first. I would teach this by having him say the action in chunks, decide what part must stay together, and then write that part first inside grouping symbols before finishing the outside operation. Once he slows down and tracks phrases like decreased by, subtracted from, quotient of, and the result, he should make quick progress.",
+  "correct": [
+    {
+      "category": "Two-step expressions from sequential directions",
+      "questions": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "18",
+        "19",
+        "24",
+        "26",
+        "34",
+        "35",
+        "38",
+        "54",
+        "61",
+        "67",
+        "69",
+        "74",
+        "75"
+      ],
+      "questionCount": 17,
+      "details": "These questions all ask Jai anand to translate a short sequence of actions into an expression, usually starting with a variable or number and then applying one more operation such as adding, subtracting, multiplying, dividing, or raising to a power. He showed strong success when the wording matched the order the expression should be written.",
+      "whyWrong": "",
+      "howToTeach": "",
+      "ifTheyUnderstand": ""
+    },
+    {
+      "category": "Grouped expressions with sums, differences, and quotients",
+      "questions": [
+        "2",
+        "20",
+        "21",
+        "22",
+        "25",
+        "28",
+        "32",
+        "36",
+        "39",
+        "49",
+        "50",
+        "52",
+        "53",
+        "62",
+        "63",
+        "64"
+      ],
+      "questionCount": 16,
+      "details": "These problems involve phrase structures like difference of, sum of, quotient of, increased by, or decreased by. Jai anand handled many of these correctly, showing that he can often recognize when a part of the expression needs to stay together as one chunk.",
+      "whyWrong": "",
+      "howToTeach": "",
+      "ifTheyUnderstand": ""
+    },
+    {
+      "category": "Three-step expressions and expressions built from products",
+      "questions": [
+        "3",
+        "4",
+        "5",
+        "7",
+        "27",
+        "30",
+        "40",
+        "42",
+        "43",
+        "44",
+        "46",
+        "55",
+        "56",
+        "60",
+        "70",
+        "73"
+      ],
+      "questionCount": 16,
+      "details": "These questions combine multiple operations, often using a product first and then another action such as doubling, subtracting, or adding. Jai anand showed that he can follow longer directions when the structure is fairly direct and the grouped parts are clear.",
+      "whyWrong": "",
+      "howToTeach": "",
+      "ifTheyUnderstand": ""
+    }
+  ],
+  "incorrect": [
+    {
+      "category": "Parentheses needed around a sum or difference before multiplying or dividing",
+      "questions": [
+        "1",
+        "16",
+        "23",
+        "37",
+        "47",
+        "59",
+        "8"
+      ],
+      "questionCount": 7,
+      "details": "These questions describe a sum or difference that must be treated as one unit before another operation happens outside it, such as multiplying a whole sum, tripling a whole difference, or dividing by a whole result.",
+      "whyWrong": "Jai anand often included the right pieces but wrote them without keeping the inside part together. That changes the meaning because multiplication or division then applies to only one part instead of the entire sum or difference.",
+      "howToTeach": "Have him underline the inside phrase first, such as the sum of 6 and g or the difference of 6 and s. Write that chunk in parentheses before doing anything outside it. A helpful sentence frame is: first build the inside result, then do the outside operation.",
+      "ifTheyUnderstand": "He will start placing parentheses more consistently and will correctly write forms like a number times a quantity or a value divided by a quantity instead of writing the operations in a flat line."
+    },
+    {
+      "category": "Order reversal in subtraction phrases",
+      "questions": [
+        "15",
+        "33",
+        "51",
+        "57",
+        "65",
+        "71",
+        "72"
+      ],
+      "questionCount": 7,
+      "details": "These questions use wording like decreased by, subtract from, subtract the result from, less than, or subtract p from the sum. In each case, the order of subtraction matters and cannot be flipped.",
+      "whyWrong": "Jai anand appears to confuse which quantity comes first in subtraction language. He often wrote the correct quantities but in the opposite order, especially when the wording was less natural than simple minus statements.",
+      "howToTeach": "Teach subtraction phrases with a verbal check: what am I starting with, and what is being taken away. Rehearse sentence patterns such as x decreased by y means x minus y, and subtract y from x also means x minus y. Use arrows or boxes to mark the starting amount first.",
+      "ifTheyUnderstand": "He will stop reversing subtraction expressions and will correctly translate comparison phrases even when the wording is longer or more indirect."
+    },
+    {
+      "category": "Outside operation not applied to the whole previous result",
+      "questions": [
+        "17",
+        "29",
+        "31",
+        "41",
+        "45",
+        "48",
+        "58"
+      ],
+      "questionCount": 7,
+      "details": "These are multi-step expressions where one operation creates a result and then a later operation acts on that entire result, such as raising a quantity to a power, dividing by a whole product, or adding onto a doubled sum.",
+      "whyWrong": "Jai anand seems to lose track of the full intermediate result. He may apply the final operation to only one nearby term instead of the entire expression that came before, especially in longer directions with three steps.",
+      "howToTeach": "Use a build-the-expression routine. After each step, pause and draw a box around the current result. Then ask, what happens to this whole box next. This makes it clear when the next operation belongs outside parentheses or another grouping symbol.",
+      "ifTheyUnderstand": "He will write longer expressions more accurately, especially when a power, division, or multiplication acts on an entire earlier expression rather than on a single number or variable."
+    },
+    {
+      "category": "Multiplication structure written without clear grouping",
+      "questions": [
+        "6",
+        "10"
+      ],
+      "questionCount": 2,
+      "details": "These questions involve repeated multiplication ideas, such as tripling a product or dividing by a powered result. The key skill is showing structure clearly so the product or power is treated correctly.",
+      "whyWrong": "Jai anand seems comfortable with the basic factors, but his written form does not always show the intended structure. Without grouping or a clear layout, the expression can be interpreted in the wrong order.",
+      "howToTeach": "Practice rewriting word directions into mini-templates like triple the product of a and b becomes 3 times quantity a times b, and divide 8 by the result means 8 over the whole previous quantity. Emphasize that structure matters as much as the symbols themselves.",
+      "ifTheyUnderstand": "He will write products, powers, and quotients in a way that clearly shows which part is being multiplied together and which part is the divisor or exponent base."
+    },
+    {
+      "category": "Operation words understood but notation is incomplete",
+      "questions": [
+        "68",
+        "9",
+        "66"
+      ],
+      "questionCount": 3,
+      "details": "In these questions, Jai anand seemed to identify the basic operation correctly, but the final expression was not fully formed in standard math notation for the full phrase.",
+      "whyWrong": "This suggests partial understanding of the action words, but not yet consistent accuracy with how to record the complete structure, especially when a quotient or multi-part subtraction is involved.",
+      "howToTeach": "Have him compare two expressions that use the same symbols but different grouping or order, then explain which one matches the words. This helps connect vocabulary meaning to exact notation.",
+      "ifTheyUnderstand": "He will move from approximate expression-writing to precise notation that matches the full verbal description."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Expression",
+      "explanation": "A math phrase with numbers, variables, and operations, but no equal sign.",
+      "englishTerm": "Expression"
+    },
+    {
+      "term": "Order of operations",
+      "explanation": "The rule for which parts of an expression must be done first.",
+      "englishTerm": "Order of operations"
+    },
+    {
+      "term": "Parentheses",
+      "explanation": "Grouping symbols that show which part stays together as one unit.",
+      "englishTerm": "Parentheses"
+    },
+    {
+      "term": "Product",
+      "explanation": "The result of multiplication, or the multiplication part of a phrase.",
+      "englishTerm": "Product"
+    },
+    {
+      "term": "Quotient",
+      "explanation": "The result of division, or the division relationship in an expression.",
+      "englishTerm": "Quotient"
+    },
+    {
+      "term": "Difference",
+      "explanation": "The result of subtraction, or the amount left after one quantity is taken from another.",
+      "englishTerm": "Difference"
+    },
+    {
+      "term": "Sum",
+      "explanation": "The result of addition, or two or more parts being added together.",
+      "englishTerm": "Sum"
+    },
+    {
+      "term": "Exponent",
+      "explanation": "A small number that tells how many times the base is multiplied by itself.",
+      "englishTerm": "Exponent"
+    }
+  ],
+  "_languageCode": "en",
+  "llmTrace": {
+    "status": "ok",
+    "skill": "prepare_abandoned_questions_lesson_plan",
+    "model": "gpt-5.4",
+    "api": "responses",
+    "usage": {
+      "input_tokens": 6942,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 3686,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 10628
+    },
+    "response_id": "resp_001f16e9d68152950069c4a1577e008197970dfcfe0a4c7a5a",
+    "response_log_url": "https://platform.openai.com/logs/resp_001f16e9d68152950069c4a1577e008197970dfcfe0a4c7a5a",
+    "response_time_ms": 67048,
+    "total_processing_time_ms": 67050,
+    "usage_tokens": {
+      "input_tokens": 6942,
+      "cached_input_tokens": 0,
+      "uncached_input_tokens": 6942,
+      "output_tokens": 3686,
+      "total_tokens": 10628
+    },
+    "raw_estimated_cost_usd": 0.043372,
+    "estimated_cost_usd": 0.043372,
+    "pricing_model_found": true,
+    "rates_per_1m_tokens_usd": {
+      "input": 2.0,
+      "cached_input": 0.5,
+      "output": 8.0
+    },
+    "pricing_source": "static_fallback"
+  },
+  "analysisModel": "gpt-5.4",
+  "analysisModelDisplayName": "GPT-5.4",
+  "analysisTitle": "Analysis using GPT-5.4",
+  "estimated_total_cost_usd": 0.057982,
+  "_meta": {
+    "jobId": "lp_143b88ca30c5",
+    "jobCreatedAt": "2026-03-26T03:00:36.138945+00:00",
+    "savedAt": "2026-03-26T03:01:46.170235+00:00"
+  },
+  "audio": {
+    "key": "client_data/amarsh_dot_anand_at_gmail_dot_com/jai_anand/lesson_plans/ixl/2001000583-7-R.2-write_variable_expressions_two_or_three_operations/analysis/audio.mp3",
+    "provider": "deepgram",
+    "generatedAt": "2026-03-26T03:02:15.940507+00:00"
+  },
+  "audioTrace": {
+    "provider": "deepgram",
+    "model": "aura-2-asteria-en",
+    "voice": null,
+    "project_id": "95401de6-75bb-48fc-9e27-55671b6d9c33",
+    "request_id": "45eeb22e-eb46-4b2e-9945-72a9e23fbc3b",
+    "characters": 974,
+    "raw_estimated_cost_usd": 0.014610000000000001,
+    "estimated_cost_usd": 0.01461,
+    "tts_response_time_ms": 26588,
+    "total_processing_time_ms": 27620,
+    "cost_source": "char_rate_estimate",
+    "cost_source_reason": "request_logs_http_403",
+    "generated_at": "2026-03-26T03:02:15.764181+00:00"
+  },
+  "estimated_total_cost_cents": 6
+}

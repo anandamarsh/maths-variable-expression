@@ -1,0 +1,21 @@
+{
+  "questionNo": "47",
+  "question": "Write an expression for the sequence of operations described below. add 10 and w , subtract u from the result, then divide v by what you have Do not simplify any part of the expression. v ( 10 + w ) \u2013 u (10+w) -u",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "v 10 + w ) \u2013 u",
+  "studentAnswer": "10+w) -u v",
+  "completeTextExtractLines": [
+    "47 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "add 10 and w , subtract u from the result, then divide v by what you have",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "v",
+    "( 10 + w ) \u2013 u",
+    "Aiden answered",
+    "(10+w) -u",
+    "v"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "questionNo": "45",
+  "question": "Write an expression for the sequence of operations described below. double u , raise the result to the 7th power, then divide what you have by t Do not simplify any part of the expression. 7 ( 2 u ) t 7 u\u22c52",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "7 2 u ) t",
+  "studentAnswer": "t 7 \u22c52",
+  "completeTextExtractLines": [
+    "45 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "double u , raise the result to the 7th power, then divide what you have by t",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "7 ( 2 u )",
+    "t",
+    "Aiden answered",
+    "t",
+    "7 u\u22c52"
+  ]
+}

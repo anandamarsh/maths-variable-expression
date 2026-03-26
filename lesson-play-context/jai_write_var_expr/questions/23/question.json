@@ -1,0 +1,19 @@
+{
+  "questionNo": "23",
+  "question": "Write an expression for the sequence of operations described below. triple the difference of 6 and s Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "3 ( 6 \u2013 s )",
+  "studentAnswer": "3\u22c56-s",
+  "completeTextExtractLines": [
+    "23 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple the difference of 6 and s",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "3 ( 6 \u2013 s )",
+    "Aiden answered",
+    "3\u22c56-s"
+  ]
+}

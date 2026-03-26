@@ -1,0 +1,19 @@
+{
+  "questionNo": "31",
+  "question": "Write an expression for the sequence of operations described below. triple m , subtract the result from n , then raise what you have to the 8th power Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "8 ( n \u2013 3 m )",
+  "studentAnswer": "3 (m\u22c53-n )",
+  "completeTextExtractLines": [
+    "31 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple m , subtract the result from n , then raise what you have to the 8th power",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "8 ( n \u2013 3 m )",
+    "Aiden answered",
+    "3 (m\u22c53-n )"
+  ]
+}

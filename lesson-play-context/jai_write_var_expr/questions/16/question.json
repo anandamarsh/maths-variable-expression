@@ -1,0 +1,19 @@
+{
+  "questionNo": "16",
+  "question": "Write an expression for the sequence of operations described below. triple the product of 5 and b Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "3 ( 5 b )",
+  "studentAnswer": "3\u22c5(5+b)",
+  "completeTextExtractLines": [
+    "16 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "triple the product of 5 and b",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "3 ( 5 b )",
+    "Aiden answered",
+    "3\u22c5(5+b)"
+  ]
+}

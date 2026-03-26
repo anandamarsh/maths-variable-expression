@@ -1,0 +1,19 @@
+{
+  "questionNo": "71",
+  "question": "Write an expression for the sequence of operations described below. subtract p from the sum of r and q Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "( r + q ) \u2013 p",
+  "studentAnswer": "p-(r+q)",
+  "completeTextExtractLines": [
+    "71 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "subtract p from the sum of r and q",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "( r + q ) \u2013 p",
+    "Aiden answered",
+    "p-(r+q)"
+  ]
+}

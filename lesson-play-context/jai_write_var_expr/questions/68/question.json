@@ -1,0 +1,19 @@
+{
+  "questionNo": "68",
+  "question": "Write an expression for the sequence of operations described below. p decreased by the product of q and 7 Do not simplify any part of the expression.",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "p \u2013 q 7",
+  "studentAnswer": "p-(q.7)",
+  "completeTextExtractLines": [
+    "68 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "p decreased by the product of q and 7",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "p \u2013 q 7",
+    "Aiden answered",
+    "p-(q.7)"
+  ]
+}

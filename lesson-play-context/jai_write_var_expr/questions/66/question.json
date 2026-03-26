@@ -1,0 +1,23 @@
+{
+  "questionNo": "66",
+  "question": "Write an expression for the sequence of operations described below. divide w by v , subtract t from the result, then subtract what you have from u Do not simplify any part of the expression. w u \u2013 \u2013 t v -t -u",
+  "choices": [],
+  "result": "incorrect",
+  "correctAnswer": "w u \u2013 \u2013 t v",
+  "studentAnswer": "w -t -u v",
+  "completeTextExtractLines": [
+    "66 of 75",
+    "Question",
+    "Write an expression for the sequence of operations described below.",
+    "divide w by v , subtract t from the result, then subtract what you have from u",
+    "Do not simplify any part of the expression.",
+    "Correct answer",
+    "w",
+    "u \u2013 \u2013 t",
+    "v",
+    "Aiden answered",
+    "w",
+    "-t -u",
+    "v"
+  ]
+}
