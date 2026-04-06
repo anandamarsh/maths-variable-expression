@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "lsof -ti :4002 | xargs kill -9 2>/dev/null; vite",
+    "dev": "lsof -ti :4003 | xargs kill -9 2>/dev/null; vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"

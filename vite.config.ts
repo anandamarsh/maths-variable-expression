@@ -6,7 +6,7 @@ export default defineConfig(({ command }) => ({
   base: command === 'build' ? '/maths-variable-expression/' : '/',
   plugins: [react(), tailwindcss()],
   server: {
-    port: 4002,
+    port: 4003,
     strictPort: true,
   },
 }))
